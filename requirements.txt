@@ -1,0 +1,7 @@
+﻿Flask
+requests
+gunicorn
+python-dotenv
+google-cloud-dialogflow==2.20.0
+google-auth
+pytz
